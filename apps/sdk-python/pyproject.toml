@@ -5,7 +5,7 @@ description = "Python SDK for Leer"
 readme = "README.md"
 requires-python = ">=3.11"
 dependencies = [
-  "httpx>=0.27.0",
+  "httpx>=0.29.0",
 ]
 
 [dependency-groups]
@@ -13,8 +13,8 @@ dev = [
   "pytest>=8.3.2",
   # Real provider SDKs for contract tests (tests/test_real_sdk_contract.py).
   # Test-only: the wrappers duck-type clients and Leer never imports these at runtime.
-  "openai>=3.41.0",
-  "anthropic>=2.3.0",
+  "openai>=3.60.0",
+  "anthropic>=2.14.0",
 ]
 
 [tool.hatch.build.targets.wheel]
